@@ -7,9 +7,9 @@ import { join } from 'node:path';
 import type { Root } from 'mdast';
 import type { Post } from './src/types';
 import path from 'node:path';
-import { uniqueString } from './src/lib/helpers';
+import { uniqueString } from './src/lib/helpers.ts';
 
-const layoutPath = join(__dirname, './src/lib/layouts/');
+const layoutPath = join(import.meta.dirname, './src/lib/layouts/');
 
 export default defineConfig({
     plugins: [
