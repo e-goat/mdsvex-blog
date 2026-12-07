@@ -8,7 +8,7 @@
     setContext('data', () => data);
 </script>
 
-<section class="mx-auto w-full max-w-5xl px-4 py-6 sm:px-6 lg:px-8 lg:py-8">
+<div class="mx-auto w-full px-4 py-6 sm:px-6 lg:px-8 lg:py-8 max-w-4xl">
     <div class="mb-8 max-w-3xl">
         <p
             class="mb-2 text-xs font-semibold uppercase tracking-[0.24em] text-cyan-700 dark:text-cyan-300"
@@ -76,4 +76,4 @@
             </button>
         {/each}
     </div>
-</section>
+</div>

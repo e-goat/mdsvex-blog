@@ -30,19 +30,18 @@
 </script>
 
 <header
-    class="fixed top-0 inset-x-0 z-20 overflow-x-clip border-b-2 border-gray-200 bg-white/20 py-2 text-sm backdrop-blur-2xl dark:border-gray-400 dark:text-amber-50"
+    class="inset-x-0 z-20 overflow-x-clip border-b-2 border-gray-200 bg-white/20 py-2 text-sm backdrop-blur-2xl dark:border-gray-400 dark:text-amber-50"
 >
     <div bind:this={root} class="mx-auto max-w-5xl px-3 sm:px-4">
         <div class="flex items-center justify-between gap-3">
             <a
-                class="header-item flex size-11 items-center justify-center rounded-full bg-indigo-950"
+                class="piksel-logo header-item flex size-11 items-center justify-center rounded-full bg-mauve-600"
                 href={resolve('/')}
             >
                 <img class="size-9 object-contain" src="/logo.gif" alt="Logo" />
             </a>
 
             <div class="flex items-center gap-2 sm:hidden">
-                <ThemeSwitch />
                 <button
                     type="button"
                     aria-expanded={mobileMenuOpen}
@@ -78,15 +77,15 @@
                     class="header-item whitespace-nowrap rounded-2xl px-4 py-3 transition-colors hover:bg-gray-400/10 dark:hover:bg-gray-400/30"
                     href={resolve('/blog')}
                 >
-                    Blog
+                    <span class="underline">blog</span>
                 </a>
-                <a
+                    <!-- This page needs UI improvements -->
+<!--                 <a
                     class="header-item whitespace-nowrap rounded-2xl px-4 py-3 transition-colors hover:bg-gray-400/10 dark:hover:bg-gray-400/30"
                     href={resolve('/projects')}
                 >
-                    Projects
-                </a>
-                <ThemeSwitch />
+                    <span class="underline">my work</span>
+                </a> -->
             </div>
         </div>
 
@@ -102,17 +101,18 @@
                             mobileMenuOpen = false;
                         }}
                     >
-                        Blog
+                        <span class="underline">blog</span>
                     </a>
-                    <a
+                    <!-- This page needs UI improvements -->
+<!--                     <a
                         class="block rounded-2xl px-4 py-3 transition-colors hover:bg-gray-400/10 dark:hover:bg-gray-400/30"
                         href={resolve('/projects')}
                         onclick={() => {
                             mobileMenuOpen = false;
                         }}
                     >
-                        Projects
-                    </a>
+                        <span class="underline">my work</span>
+                    </a> -->
                 </div>
             </div>
         {/if}

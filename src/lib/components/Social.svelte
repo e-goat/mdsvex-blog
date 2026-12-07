@@ -19,7 +19,7 @@
         <img
             alt="GIT logo"
             class="hover:scale-150 transition-transform"
-            src={themeState.type === 'dark' ? GitLogoDark : GitLogo}
+            src={/*themeState.type === 'dark' ? GitLogoDark : GitLogo*/GitLogoDark}
             width={logoSize[0]}
             height={logoSize[1]}
         />
@@ -29,7 +29,7 @@
         <img
             alt="LinkedIn logo"
             class="hover:scale-150 transition-transform"
-            src={themeState.type === 'dark' ? LinkedInLogoDark : LinkedInLogo}
+            src={/*themeState.type === 'dark' ? LinkedInLogoDark : LinkedInLogo*/LinkedInLogoDark}
             width={logoSize[0]}
             height={logoSize[1]}
         />
@@ -39,7 +39,7 @@
         <img
             alt="X logo"
             class="hover:scale-150 transition-transform"
-            src={themeState.type === 'dark' ? xLogoDark : xLogo}
+            src={/*themeState.type === 'dark' ? xLogoDark : xLogo*/xLogo}
             width={logoSize[0]}
             height={logoSize[1]}
         />

@@ -104,31 +104,28 @@
 <article
     class={`mx-auto w-full px-4 py-6 sm:px-6 lg:px-8 lg:py-8 ${date ? 'max-w-5xl' : 'max-w-4xl'}`}
 >
-    <header class="mb-10 border-b border-slate-200/70 pb-8 dark:border-slate-700">
-        {#if date}
-            <p
-                class="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-cyan-700 dark:text-cyan-300"
+    {#if date}
+        <header class="mb-10 pb-8">
+                <p
+                    class="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-cyan-700 dark:text-cyan-300"
+                >
+                    Blog post
+                </p>
+            <h1
+                class="mb-4 text-3xl font-semibold tracking-tight text-slate-950 dark:text-slate-50 sm:text-4xl"
             >
-                Blog post
+                {title}
+            </h1>
+            <p class="max-w-3xl text-lg leading-8 text-slate-700 dark:text-slate-300">
+                {description}
             </p>
-        {/if}
-        <h1
-            class="mb-4 text-3xl font-semibold tracking-tight text-slate-950 dark:text-slate-50 sm:text-4xl"
-        >
-            {title}
-        </h1>
-        <p class="max-w-3xl text-lg leading-8 text-slate-700 dark:text-slate-300">
-            {description}
-        </p>
-        {#if date}
-            <time
-                class="mt-4 inline-flex rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-medium text-slate-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300"
-            >
-                {date}
-            </time>
-        {/if}
-    </header>
-
+                <time
+                    class="mt-4 inline-flex rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-medium text-slate-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300"
+                >
+                    {date}
+                </time>
+        </header>
+    {/if}
     <div
         class={date
             ? 'lg:grid lg:grid-cols-[minmax(0,1fr)_12rem] lg:gap-10 xl:grid-cols-[minmax(0,1fr)_14rem]'
